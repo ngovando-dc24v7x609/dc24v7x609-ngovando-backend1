@@ -1,8 +1,12 @@
 module.exports = {
   env: {
-    node: true,       // Cho phép dùng Node.js
-    commonjs: true,   // Cho phép dùng require/exports
-    es2021: true,     // Hỗ trợ cú pháp ES2021
+    node: true,
+    commonjs: true,
+    es2021: true,
   },
   extends: ['eslint:recommended', 'prettier'],
+  rules: {
+    // Nếu muốn thêm quy tắc ESLint tùy chỉnh thì viết ở đây, ví dụ:
+    // 'no-unused-vars': 'warn',
+  },
 };
